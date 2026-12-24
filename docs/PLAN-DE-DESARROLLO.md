@@ -8,6 +8,7 @@
 4. Límites de plan aplicados al crear.
 5. IA de contenido, respuestas y recomendación, solo cuando el usuario lo pide.
 6. Integraciones oficiales preparadas como estado bloqueado, no como conexión falsa.
+7. Identidad visual con modo oscuro, modo claro y automático. Ajustes explica qué sigue sin existir.
 
 ## Siguiente, cuando existan credenciales y aprobación
 

@@ -14,3 +14,4 @@ Prueba manual mínima:
 4. Crear una pieza con fecha e intentar publicarla: queda bloqueada.
 5. Crear un prospecto y ver el conteo del panel.
 6. En administración, reclamar el rol solo la primera vez y editar un tope.
+7. En la barra o en Ajustes, cambiar Oscuro, Claro y Automático, recargar y comprobar que se conserva.

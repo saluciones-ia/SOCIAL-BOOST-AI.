@@ -12,6 +12,13 @@ Esta base corre en React, TypeScript y Tailwind. Los datos viven en Postgres. El
 - Comentarios, mensajes y métricas manuales, etiquetados como tales.
 - Estudio de contenido con IA real, bajo el tope del plan.
 - Prospectos, invitaciones, avisos, bitácora y planes editables por un admin de plataforma.
+- Dos temas completos: oscuro (grafito, azul noche, violeta y cian) y claro (blanco, azul, acentos violeta y cian). El selector está en la barra y en Ajustes, con Oscuro, Claro y Automático.
+
+## Apariencia
+
+La preferencia vive en el navegador (`sba.appearance`). Con sesión también se guarda para ese usuario (`sba.appearance.user.<id>`). Recargar o cerrar sesión no la borra. Si otra persona entra en el mismo navegador, recupera la suya. Automático sigue `prefers-color-scheme`.
+
+No hay formulario de registro con contraseña. La cuenta se crea al entrar con Google o X. En un entorno con el acceso desactivado, el panel usa la sesión de desarrollo.
 
 ## Qué no hace todavía
 

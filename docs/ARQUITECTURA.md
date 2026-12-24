@@ -24,6 +24,10 @@ Firebase no está disponible en el runtime donde este producto se construye y pu
 4. Los planes viven en tabla y el admin de plataforma cambia precios y topes.
 5. Publicar, sincronizar y leer insights oficiales devuelven error y no cambian una cuenta a “conectada”.
 
+## Apariencia
+
+El tema no es un mock. Oscuro y claro cambian los mismos tokens (`ink`, `panel`, `accent`, `violet`, `cyan`) en todo el producto: inicio, acceso, panel, menú, gráficas y ajustes. La elección se aplica antes del primer pintado y se conserva por usuario en `localStorage`. No se guarda en Postgres: no hace falta una migración ni un dato sensible.
+
 ## Carpetas
 
 ```text
@@ -31,7 +35,9 @@ src/routes/                 páginas (inicio, acceso, panel)
 src/routes/app/             módulos del producto
 src/lib/social/server.ts    reglas, límites e integraciones
 src/lib/social/context.tsx  espacio activo en el cliente
-src/components/             navegación y piezas visuales
+src/components/             navegación, marca y selector de apariencia
+src/lib/theme.ts            preferencia oscuro / claro / automático
+src/routes/app/ajustes.tsx  configuración real: tema, cuenta y límites honestos
 migrations/0001_auth.sql    identidad
 migrations/0002_social_boost.sql
 docs/                       este diseño
